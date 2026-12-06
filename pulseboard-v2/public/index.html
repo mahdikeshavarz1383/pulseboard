@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020"><meta name="description" content="PulseBoard؛ داشبورد زندهٔ رمزارز، خبر، فناوری و فوتبال">
+  <title>PulseBoard | نبض جهان</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="logo">P</span><span>Pulse<span class="accent">Board</span><small>نبض اتفاقات مهم</small></span></a><div class="top-actions"><span class="live"><i></i> پایش خودکار</span><button id="refresh" class="icon-btn" title="به‌روزرسانی">↻</button></div></header>
+<main class="container">
+  <section class="hero"><div><div class="eyebrow">YOUR WORLD, IN ONE VIEW</div><h1>از اتفاقات مهم <span>عقب نمان.</span></h1><p>بازار رمزارز، خبرهای جهان، فناوری و فوتبال؛ یک‌جا و به زبان ساده.</p></div><div class="clock"><span>آخرین بررسی</span><strong id="lastUpdate">در حال دریافت…</strong><small id="connection">در حال اتصال به سرویس‌ها</small></div></section>
+  <section class="section-head"><div><span class="eyebrow">MARKET WATCH</span><h2>بازار رمزارز</h2></div><span class="subtle">قیمت برحسب دلار · تغییر ۲۴ ساعته</span></section>
+  <section id="crypto" class="crypto-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></section>
+  <div class="main-grid">
+    <section class="panel news-panel"><div class="panel-head"><div><span class="eyebrow">LATEST UPDATES</span><h2>خبرهای مهم</h2></div><span class="live"><i></i> به‌روزرسانی دوره‌ای</span></div>
+      <div class="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="iran">ایران و منطقه</button><button class="filter" data-filter="world">جهان</button><button class="filter" data-filter="tech">فناوری</button><button class="filter" data-filter="security">امنیت</button></div>
+      <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="جست‌وجو در عنوان خبرها…"></div>
+      <div id="news" class="news-list"><div class="empty">در حال دریافت خبرها…</div></div>
+      <div id="newsMeta" class="panel-foot"></div>
+    </section>
+    <aside class="side-column">
+      <section class="panel"><div class="panel-head"><div><span class="eyebrow">MATCH CENTER</span><h2>نتایج فوتبال</h2></div><span class="tag">مسابقات</span></div><div id="football" class="football-list"><div class="empty">در حال بررسی…</div></div></section>
+      <section class="panel radar"><div class="panel-head"><div><span class="eyebrow">TECH RADAR</span><h2>رادار فناوری</h2></div><span class="radar-icon">⌁</span></div><div class="radar-item"><b>هوش مصنوعی</b><span>AI</span><p>تحولات مدل‌ها و ابزارهای هوشمند</p></div><div class="radar-item"><b>زیرساخت و کلاد</b><span>DEVOPS</span><p>Docker، لینوکس و سرویس‌های ابری</p></div><div class="radar-item"><b>امنیت سایبری</b><span>SECURITY</span><p>آسیب‌پذیری‌ها و هشدارهای امنیتی</p></div></section>
+      <section class="panel source-panel"><b>شفافیت منابع</b><p>خبرها از RSS ناشران دریافت می‌شوند. زمان انتشار و دسترس‌پذیری هر منبع به خود ناشر و شبکهٔ سرور وابسته است.</p><div id="sources" class="source-list">منابع پس از دریافت نمایش داده می‌شوند.</div></section>
+    </aside>
+  </div>
+  <footer>PulseBoard v2.0 <span>·</span> ساخته‌شده برای یک نگاه سریع به جهان <span id="pollInfo"></span></footer>
+</main><div id="toast" class="toast" role="status"></div><script src="/app.js" defer></script>
+</body></html>
